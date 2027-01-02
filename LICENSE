@@ -19,3 +19,50 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+----------------------------------------------------------------------------------------------------------------
+
+"editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": ["keyword", "storage", "entity.name.function"],
+        "settings": { "foreground": "#C6F26A" },
+      },
+      { "scope": ["string"], "settings": { "foreground": "#9ECBFF" } },
+      {
+        "scope": ["constant.numeric", "constant.language"],
+        "settings": { "foreground": "#F59E6C" },
+      },
+      {
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "meta.object-literal.key",
+        ],
+        "settings": { "foreground": "#B9A8FF" },
+      },
+      {
+        "scope": ["entity.name.type", "support.class"],
+        "settings": { "foreground": "#6CB6FF" },
+      },
+      {
+        "scope": ["variable", "variable.other.object", "variable.parameter"],
+        "settings": { "foreground": "#cbcbda" },
+      },
+      {
+        "scope": ["punctuation", "meta.brace", "keyword.operator"],
+        "settings": { "foreground": "#8A8D84" },
+      },
+      {
+        "scope": ["storage.type.function.arrow"],
+        "settings": { "foreground": "#C6F26A" },
+      },
+      {
+        "scope": ["comment", "punctuation.definition.comment"],
+        "settings": { "foreground": "#63665C", "fontStyle": "italic" },
+      },
+    ],
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
